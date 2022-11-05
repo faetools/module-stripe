@@ -4,9 +4,11 @@
 {{ if not $id }}{{ errorf "stripe/pricing-table id not defined" }}{{ end }}
 {{ if not $key }}{{ errorf "stripe/pricing-table publishable-key not defined" }}{{ end }}
 
+{{ $js := resources.GetRemote "https://js.stripe.com/v3/pricing-table.js" | resources.Copy "pricing-table.js" }}
+
 <script
 	async
-	src="https://js.stripe.com/v3/pricing-table.js"
+	src="{{ $js.RelPermalink }}"
 ></script>
 
 <stripe-pricing-table
