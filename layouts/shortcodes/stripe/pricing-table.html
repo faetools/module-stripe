@@ -1,0 +1,15 @@
+{{ $id := .Get 0 | default (.Get "id") }}
+{{ $key := .Get 1 | default (.Get "publishable-key") }}
+
+{{ if not $id }}{{ errorf "stripe/pricing-table id not defined" }}{{ end }}
+{{ if not $key }}{{ errorf "stripe/pricing-table publishable-key not defined" }}{{ end }}
+
+<script
+	async
+	src="https://js.stripe.com/v3/pricing-table.js"
+></script>
+
+<stripe-pricing-table
+	pricing-table-id="{{ $id }}"
+	publishable-key="{{ $key }}"
+></stripe-pricing-table>
