@@ -1,8 +1,8 @@
 {{ $id := .Get 0 | default (.Get "id") }}
 {{ $key := .Get 1 | default (.Get "publishable-key") }}
 
-{{ if not $id }}{{ errorf "stripe/pricing-table id not defined" }}{{ end }}
-{{ if not $key }}{{ errorf "stripe/pricing-table publishable-key not defined" }}{{ end }}
+{{ if not $id }}{{ errorf "stripe/pricing-table id not defined on %s" .Page.Path }}{{ end }}
+{{ if not $key }}{{ errorf "stripe/pricing-table publishable-key not defined on %s" .Page.Path }}{{ end }}
 
 {{ $js := resources.GetRemote "https://js.stripe.com/v3/pricing-table.js" | resources.Copy "pricing-table.js" }}
 
