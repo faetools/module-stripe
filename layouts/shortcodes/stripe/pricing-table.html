@@ -1,4 +1,4 @@
-{{ $id := .Get 0 | default (.Get "id") }}
+{{ $id := .Get 0 | default (.Get "id") | default (.Get "pricing-table-id") }}
 {{ $key := .Get 1 | default (.Get "publishable-key") }}
 
 {{ if not $id }}{{ errorf "stripe/pricing-table id not defined on %s" .Page.Path }}{{ end }}
