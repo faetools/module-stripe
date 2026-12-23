@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Products on Example Stripe Site</title>
+		<link>https://example.org/products/</link>
+		<description>Recent content in Products on Example Stripe Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<atom:link href="https://example.org/products/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A sample product</title>
+				<link>https://example.org/products/my-product/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/products/my-product/</guid>
+				<description>&lt;p&gt;Please buy our product:&lt;/p&gt;&#xA;&lt;script async src=&#34;https://example.org/pricing-table.js&#34;&gt;&lt;/script&gt;&lt;stripe-pricing-table pricing-table-id=&#34;prctbl_1M0txrKptVwPWsXaJW5gXCXH&#34; publishable-key=&#34;pk_live_nfRI4TKc5ZmvQN1Qg9VYn6kW&#34;&gt;&lt;/stripe-pricing-table&gt;</description>
+			</item>
+	</channel>
+</rss>
