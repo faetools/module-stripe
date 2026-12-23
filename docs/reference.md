@@ -23,18 +23,16 @@ Defined in [`layouts/partials/stripe/pricing-table.html`](../layouts/partials/st
 
 ## Shortcodes
 
-- [stripe/pricing-table](#stripepricing-table-1) renders the Stripe pricing table id with the publishable-key, as the stripe/pricing-table partial renders it, and fails without either.
+- [stripe/pricing-table](#stripepricing-table-1) renders the Stripe pricing table id with the publishable-key, as the stripe/pricing-table partial renders it.
 
 ### stripe/pricing-table
 
 stripe/pricing-table renders the Stripe pricing table id with the
-publishable-key, as the stripe/pricing-table partial renders it, and fails
-without either. pricing-table-id is another name for id.
+publishable-key, as the stripe/pricing-table partial renders it.
 
 | Parameter | Position | Type |
 | --- | --- | --- |
-| `id` | 0 | `string`, optional |
-| `publishable-key` | 1 | `string`, optional |
-| `pricing-table-id` | | `string`, optional |
+| `id` | 0 | `string` |
+| `publishable-key` | 1 | `string` |
 
 Defined in [`layouts/shortcodes/stripe/pricing-table.html`](../layouts/shortcodes/stripe/pricing-table.html).
