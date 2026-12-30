@@ -3,6 +3,35 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Stripe pricing tables in Hugo pages</h3>
+
+A Hugo module with a shortcode for a Stripe pricing table, which shows your products and their prices and takes the visitor to the checkout. You design the table in Stripe, and the site needs no server for it.
+
+## Usage
+
+Import the module in the configuration of the site or module:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-stripe
+```
+
+Then give `stripe/pricing-table` the table's ID and your publishable key, both in the code Stripe offers for the table. The publishable key is meant to be public. Never use the secret key, which starts with `sk_`:
+
+```go-html-template
+{{< stripe/pricing-table id=prctbl_YOUR_TABLE publishable-key=pk_live_YOUR_KEY >}}
+```
+
+Layouts have a partial of the same name:
+
+```go-html-template
+{{ partial "stripe/pricing-table" (dict "Page" . "ID" "prctbl_YOUR_TABLE" "Key" "pk_live_YOUR_KEY") }}
+```
+
+The build fetches Stripe's script and puts a copy on the site, so it needs the network.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
